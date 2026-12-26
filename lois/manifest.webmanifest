@@ -1,0 +1,17 @@
+{
+ "name": "Les 45 lois",
+ "short_name": "45 lois",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b1719",
+ "theme_color": "#0b1719",
+ "icons": [
+  {
+   "src": "icone.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
